@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "afterAgentThought": {
+      "command": "agent/scripts/counter-hooks/on-agent-turn.sh"
+    },
+    "afterAgentResponse": {
+      "command": "agent/scripts/counter-hooks/on-agent-end.sh"
+    }
+  }
+}

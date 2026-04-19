@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~*
+
+# User-specific (don't track these in the package repo)
+my-projects/*/gleanings.md
+my-projects/*/z_archive/
+my-learnings/learning-categories/*
+my-dev/*
+
+# Keep structure with .gitkeep
+!my-dev/.gitkeep
+!my-learnings/learning-categories/.gitkeep
